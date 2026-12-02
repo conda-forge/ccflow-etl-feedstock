@@ -1,6 +1,6 @@
 context:
   name: ccflow-etl
-  version: "0.4.3"
+  version: "0.4.4"
   python_min: "3.11"
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name|replace("-", "_") }}-${{ version }}.tar.gz
-  sha256: ff9a4d3eb60e1061debf176b4014a1f34e507b91c639d49ca867ca3517ee5abf
+  sha256: fc3192c8afce116601e6f84673996ac4905af9b61101565df41d0fc6ec41d015
 
 build:
   number: 0
